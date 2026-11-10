@@ -1,7 +1,7 @@
 public class HelloWorld {
 
     static String greeting() {
-        return "Hello, World!";
+        return "Hello from a1!";
     }
 
     static String suffix() {
