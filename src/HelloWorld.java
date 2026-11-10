@@ -1,11 +1,11 @@
 public class HelloWorld {
 
     static String greeting() {
-        return "Hello, World!";
+        return "Hello from b1!";
     }
 
     static String suffix() {
-        return "";
+        return " (b1)";
     }
 
     public static void main(String[] args) {
