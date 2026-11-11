@@ -5,7 +5,7 @@ public class HelloWorld {
     }
 
     static String suffix() {
-        return "";
+        return " (a2)";
     }
 
     public static void main(String[] args) {
